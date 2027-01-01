@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-densidad="pessoas por hectare">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<title>Viviendo Madrid: como é viver em Madri de verdade</title>
+<meta name="description" content="Como é viver em Madri: bairros, aluguel, custo de vida e mudança, com dados e passeando pelas ruas.">
+<meta name="theme-color" content="#FFC629">
+<meta property="og:title" content="Viviendo Madrid">
+<meta property="og:description" content="Como é viver em Madri de verdade: bairros, aluguel, custo de vida e mudança.">
+<meta property="og:image" content="https://viviendomadrid.es/logo.png">
+<meta property="og:url" content="https://viviendomadrid.es/pt/">
+<link rel="canonical" href="https://viviendomadrid.es/pt/">
+<link rel="alternate" hreflang="es" href="https://viviendomadrid.es/">
+<link rel="alternate" hreflang="pt-BR" href="https://viviendomadrid.es/pt/">
+<link rel="alternate" hreflang="en" href="https://viviendomadrid.es/en/">
+<link rel="alternate" hreflang="x-default" href="https://viviendomadrid.es/">
+<link rel="icon" href="/logo.png">
+<link rel="preload" href="/Poppins-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/home.css?v=4">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<canvas id="mapa" aria-hidden="true"></canvas>
+<div id="etiquetas" aria-hidden="true"></div>
+
+<header class="barra">
+  <a href="#inicio" class="logo"><img src="/img/logo.webp" alt="Viviendo Madrid, voltar ao topo" width="64" height="64"></a>
+  <nav class="idiomas" aria-label="Idioma">
+    <a href="/" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a>
+    <a href="/pt/" aria-current="page" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português">PT</a>
+    <a href="/en/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  </nav>
+  <a class="boton" href="https://www.youtube.com/@viviendomadrid"><span class="largo">Canal no </span>YouTube</a>
+</header>
+
+<main>
+  <section id="inicio" class="escena inicio" data-escena="inicio">
+    <div class="fijo">
+      <div class="texto">
+        <h1>Como é <em>de verdade</em> viver em Madri?</h1>
+        <p>Bairros, aluguel, custo de vida e mudança. Contamos em vídeo, com dados e passeando pelas ruas.</p>
+        <div class="botones">
+          <a class="boton" href="https://youtu.be/9BokOXyWzeA">Ver o último vídeo</a>
+          <span class="baja">Desça e monte a cidade</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena" data-escena="puzle">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Madri é um quebra-cabeça de <em>131 bairros</em></h2>
+        <p>Cada peça é um deles, com sua forma real.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena" data-escena="altura">
+    <div class="fijo">
+      <div class="texto">
+        <h2>E não há dois <em>iguais</em></h2>
+        <p>Quanto mais alto o bloco, mais gente vive por hectare: 480 pessoas em San Diego e menos de uma em El Pardo.</p>
+        <p class="fuente">Prefeitura de Madri, Panel de indicadores 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="acacias">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Acacias</h2>
+        <p>O bairro residencial de Madri que fica a um passo de Sol.</p>
+        <a class="video" href="https://youtu.be/Fw7ZFChK6JY"><img src="/img/04.webp" alt="" width="1120" height="630" loading="lazy"><span>Ver o vídeo de Acacias <small>Em espanhol, com legendas em português</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="salamanca">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Bairro de Salamanca</h2>
+        <p>O que ninguém te conta sobre o bairro mais caro de Madri.</p>
+        <a class="video" href="https://youtu.be/d3zyBvNQhJI"><img src="/img/06.webp" alt="" width="1120" height="630" loading="lazy"><span>Ver o vídeo de Salamanca <small>Em espanhol, com legendas em português</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="hispano">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Hispano&shy;américa</h2>
+        <p>Morar ao lado do Bernabéu: sonho ou pesadelo?</p>
+        <a class="video" href="https://youtu.be/9BokOXyWzeA"><img src="/img/08.webp" alt="" width="1120" height="630" loading="lazy"><span>Ver o vídeo de Hispanoamérica <small>Em espanhol, com legendas em português</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena balanza" data-escena="balanza">
+    <div class="fijo">
+      <h2>Vale o que custa? <em>Nós pesamos</em></h2>
+      <div class="peso">
+        <div class="brazo"></div>
+        <a class="plato izq" href="https://youtu.be/0IbNGNGgSqY"><i></i><img src="/img/05.webp" alt="" width="1120" height="630" loading="lazy"><span>Os 10 bairros mais subvalorizados <small>Legendas em português</small></span></a>
+        <a class="plato der" href="https://youtu.be/8nE6Kb74tGM"><i></i><img src="/img/07.webp" alt="" width="1120" height="630" loading="lazy"><span>Os 10 bairros mais supervalorizados <small>Legendas em português</small></span></a>
+        <div class="pie"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="maleta" data-escena="maleta">
+    <h2>Antes de fazer <em>as malas</em></h2>
+    <a class="ficha" href="https://youtu.be/rxGFmM7S00Q">
+      <img src="/img/01.webp" alt="" width="1120" height="630" loading="lazy">
+      <div><h3>O que ninguém te conta antes de se mudar para Madri</h3><span>Ver o vídeo (em espanhol)</span></div>
+    </a>
+    <a class="ficha oscura" href="https://youtu.be/D2fkzixlylk">
+      <img src="/img/02.webp" alt="" width="1120" height="630" loading="lazy">
+      <div><h3>Crise da moradia: o que você precisa saber antes de se mudar</h3><span>Ver o vídeo (em espanhol)</span></div>
+    </a>
+  </section>
+
+  <section class="escena final" data-escena="final">
+    <div class="fijo">
+      <div class="texto">
+        <h2>E você, onde se <em>encaixa</em>?</h2>
+        <p>Percorremos Madri bairro a bairro para você descobrir antes de se mudar.</p>
+        <div class="botones">
+          <a class="boton" href="https://www.youtube.com/@viviendomadrid?sub_confirmation=1">Inscreva-se no YouTube</a>
+          <a class="boton claro" href="https://www.instagram.com/viviendomadrid.es/">Siga a gente no Instagram</a>
+        </div>
+      </div>
+      <footer>Viviendo Madrid · <a href="/privacidad/">Política de privacidade (em espanhol)</a> · Limites dos bairros: Geoportal da Prefeitura de Madri</footer>
+    </div>
+  </section>
+</main>
+<script src="/earcut.min.js" defer></script>
+<script src="/home.js?v=4" defer></script>
+</body>
+</html>
