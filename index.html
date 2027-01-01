@@ -3,44 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Viviendo Madrid</title>
+<title>Viviendo Madrid: cómo es de verdad vivir en Madrid</title>
 <meta name="description" content="Cómo es vivir en Madrid: barrios, alquiler, coste de vida y mudanza, con datos y paseando por sus calles.">
+<meta name="theme-color" content="#FFC629">
+<meta property="og:title" content="Viviendo Madrid">
+<meta property="og:description" content="Cómo es de verdad vivir en Madrid: barrios, alquiler, coste de vida y mudanza.">
+<meta property="og:image" content="https://viviendomadrid.es/logo.png">
+<meta property="og:url" content="https://viviendomadrid.es/">
 <link rel="icon" href="/logo.png">
-<link rel="stylesheet" href="/estilo.css">
+<link rel="preload" href="/Poppins-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/home.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="caja">
-  <header>
-    <img src="/logo.png" alt="" width="84" height="84">
-    <span>Viviendo Madrid</span>
-  </header>
+<canvas id="mapa" aria-hidden="true"></canvas>
+<div id="etiquetas" aria-hidden="true"></div>
 
-  <main>
-    <h1>Cómo es <em>de verdad</em> vivir en Madrid</h1>
-    <p>Barrios, alquiler, coste de vida y mudanza. Lo contamos en vídeo, con datos y paseando por sus calles.</p>
-    <div class="botones">
-      <a class="boton claro" href="https://youtu.be/9BokOXyWzeA">Ver el último vídeo</a>
-      <a class="boton" href="https://www.youtube.com/@viviendomadrid">Canal de YouTube</a>
-      <a class="boton" href="https://www.instagram.com/viviendomadrid.es/">Instagram</a>
+<header class="barra">
+  <a href="#inicio" class="logo"><img src="/img/logo.webp" alt="Viviendo Madrid, volver arriba" width="64" height="64"></a>
+  <a class="boton" href="https://www.youtube.com/@viviendomadrid">Canal de YouTube</a>
+</header>
+
+<main>
+  <section id="inicio" class="escena inicio" data-escena="inicio">
+    <div class="fijo">
+      <div class="texto">
+        <h1>¿Cómo es <em>de verdad</em> vivir en Madrid?</h1>
+        <p>Barrios, alquiler, coste de vida y mudanza. Lo contamos en vídeo, con datos y paseando por sus calles.</p>
+        <div class="botones">
+          <a class="boton" href="https://youtu.be/9BokOXyWzeA">Ver el último vídeo</a>
+          <span class="baja">Baja y monta la ciudad</span>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <h2>Vídeos</h2>
-    <ul class="videos">
-      <li><a href="https://youtu.be/9BokOXyWzeA">Vivir al lado del Bernabéu: ¿sueño o pesadilla? Barrio de Hispanoamérica</a></li>
-      <li><a href="https://youtu.be/8nE6Kb74tGM">Los 10 barrios más sobrevalorados de Madrid, según los datos</a></li>
-      <li><a href="https://youtu.be/0IbNGNGgSqY">Los 10 barrios más infravalorados de Madrid (según los datos)</a></li>
-      <li><a href="https://youtu.be/d3zyBvNQhJI">Lo que nadie te cuenta del barrio más caro de Madrid</a></li>
-      <li><a href="https://youtu.be/Fw7ZFChK6JY">El barrio residencial de Madrid que está a un paso de Sol</a></li>
-      <li><a href="https://youtu.be/D2fkzixlylk">Crisis de la vivienda: lo que tienes que saber antes de mudarte a Madrid</a></li>
-      <li><a href="https://youtu.be/rxGFmM7S00Q">Lo que nadie te cuenta antes de mudarte a Madrid en 2026</a></li>
-    </ul>
+  <section class="escena" data-escena="puzle">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Madrid es un puzle de <em>131 barrios</em></h2>
+        <p>Cada pieza es uno de ellos, con su forma real.</p>
+      </div>
+    </div>
+  </section>
 
-    <h2>La aplicación «Viviendo Madrid subidas»</h2>
-    <p>Es una herramienta interna del canal. Sube nuestros propios vídeos a YouTube y les añade el título, la descripción, las etiquetas, la miniatura, los subtítulos y la fecha de publicación. Solo la usa el titular del canal: no está abierta a otras personas ni recoge datos de los visitantes.</p>
-    <p>Para hacerlo pide permiso para gestionar los vídeos del canal Viviendo Madrid en YouTube. Lo explicamos en la <a href="/privacidad/">política de privacidad</a>.</p>
-  </main>
+  <section class="escena" data-escena="altura">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Y no hay dos <em>iguales</em></h2>
+        <p>Cuanto más alto es el bloque, más gente vive por hectárea: 480 personas en San Diego y menos de una en El Pardo.</p>
+        <p class="fuente">Ayuntamiento de Madrid, Panel de indicadores 2026</p>
+      </div>
+    </div>
+  </section>
 
-  <footer>Viviendo Madrid · <a href="/privacidad/">Política de privacidad</a></footer>
-</div>
+  <section class="escena barrio" data-escena="acacias">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Acacias</h2>
+        <p>El barrio residencial de Madrid que está a un paso de Sol.</p>
+        <a class="video" href="https://youtu.be/Fw7ZFChK6JY"><img src="/img/04.webp" alt="" width="1120" height="630" loading="lazy"><span>Ver el vídeo de Acacias</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="salamanca">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Barrio de Salamanca</h2>
+        <p>Lo que nadie te cuenta del barrio más caro de Madrid.</p>
+        <a class="video" href="https://youtu.be/d3zyBvNQhJI"><img src="/img/06.webp" alt="" width="1120" height="630" loading="lazy"><span>Ver el vídeo de Salamanca</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="hispano">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Hispano&shy;américa</h2>
+        <p>Vivir al lado del Bernabéu: ¿sueño o pesadilla?</p>
+        <a class="video" href="https://youtu.be/9BokOXyWzeA"><img src="/img/08.webp" alt="" width="1120" height="630" loading="lazy"><span>Ver el vídeo de Hispanoamérica</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena balanza" data-escena="balanza">
+    <div class="fijo">
+      <h2>¿Vale lo que cuesta? <em>Lo pesamos</em></h2>
+      <div class="peso">
+        <div class="brazo"></div>
+        <a class="plato izq" href="https://youtu.be/0IbNGNGgSqY"><i></i><img src="/img/05.webp" alt="" width="1120" height="630" loading="lazy"><span>Los 10 barrios más infravalorados</span></a>
+        <a class="plato der" href="https://youtu.be/8nE6Kb74tGM"><i></i><img src="/img/07.webp" alt="" width="1120" height="630" loading="lazy"><span>Los 10 barrios más sobrevalorados</span></a>
+        <div class="pie"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="maleta" data-escena="maleta">
+    <h2>Antes de hacer <em>la maleta</em></h2>
+    <a class="ficha" href="https://youtu.be/rxGFmM7S00Q">
+      <img src="/img/01.webp" alt="" width="1120" height="630" loading="lazy">
+      <div><h3>Lo que nadie te cuenta antes de mudarte a Madrid</h3><span>Ver el vídeo</span></div>
+    </a>
+    <a class="ficha oscura" href="https://youtu.be/D2fkzixlylk">
+      <img src="/img/02.webp" alt="" width="1120" height="630" loading="lazy">
+      <div><h3>Crisis de la vivienda: lo que tienes que saber antes de mudarte</h3><span>Ver el vídeo</span></div>
+    </a>
+  </section>
+
+  <section class="escena final" data-escena="final">
+    <div class="fijo">
+      <div class="texto">
+        <h2>¿Y tú, dónde <em>encajas</em>?</h2>
+        <p>Recorremos Madrid barrio a barrio para que lo descubras antes de mudarte.</p>
+        <div class="botones">
+          <a class="boton" href="https://www.youtube.com/@viviendomadrid?sub_confirmation=1">Suscríbete en YouTube</a>
+          <a class="boton claro" href="https://www.instagram.com/viviendomadrid.es/">Síguenos en Instagram</a>
+        </div>
+      </div>
+      <footer>Viviendo Madrid · <a href="/privacidad/">Política de privacidad</a> · Límites de los barrios: Geoportal del Ayuntamiento de Madrid</footer>
+    </div>
+  </section>
+</main>
+<script src="/earcut.min.js" defer></script>
+<script src="/home.js" defer></script>
 </body>
 </html>
