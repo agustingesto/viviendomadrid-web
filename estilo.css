@@ -1,0 +1,33 @@
+@font-face { font-family: Poppins; font-weight: 400; src: url(/Poppins-Regular.ttf); font-display: swap; }
+@font-face { font-family: Poppins; font-weight: 600; src: url(/Poppins-SemiBold.ttf); font-display: swap; }
+@font-face { font-family: Poppins; font-weight: 800; src: url(/Poppins-ExtraBold.ttf); font-display: swap; }
+@font-face { font-family: Poppins; font-weight: 800; font-style: italic; src: url(/Poppins-ExtraBoldItalic.ttf); font-display: swap; }
+
+:root { --crema: #F6F1E9; --negro: #1E1E1E; --amarillo: #FFC629; --gris: #5A5F64; --linea: #CFC6B8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--crema); color: var(--negro); font: 400 18px/1.6 Poppins, system-ui, sans-serif; }
+.caja { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: var(--amarillo); }
+a:focus-visible { outline: 3px solid var(--negro); outline-offset: 3px; }
+
+header { display: flex; align-items: center; gap: 16px; }
+header img { width: 84px; height: 84px; }
+header span { font-weight: 600; }
+
+h1 { font-weight: 800; font-size: clamp(34px, 7vw, 58px); line-height: 1.1; margin: 36px 0 16px; text-wrap: balance; }
+h1 em { background: var(--amarillo); padding: 0 .18em; white-space: nowrap; }
+h2 { font-weight: 800; font-size: 26px; line-height: 1.25; margin: 48px 0 12px; }
+p { margin: 0 0 16px; max-width: 62ch; }
+
+.botones { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
+.boton { font-weight: 600; text-decoration: none; padding: 14px 22px; background: var(--negro); color: var(--crema); }
+.boton.claro { background: var(--amarillo); color: var(--negro); }
+.boton:hover { text-decoration: underline; }
+
+.videos { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--negro); }
+.videos a { display: block; padding: 16px 0; border-bottom: 1px solid var(--linea); font-weight: 600; text-decoration: none; }
+.videos a:hover { text-decoration: underline; }
+
+ul.normal { padding-left: 22px; max-width: 62ch; }
+ul.normal li { margin-bottom: 8px; }
+footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--linea); color: var(--gris); font-size: 16px; }
