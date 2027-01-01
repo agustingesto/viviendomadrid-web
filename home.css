@@ -19,6 +19,11 @@ img { display: block; width: 100%; height: auto; }
 .barra { position: fixed; z-index: 5; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 18px var(--margen); pointer-events: none; }
 .barra > * { pointer-events: auto; }
 .barra .logo img { width: 64px; height: 64px; border-radius: 50%; }
+.idiomas { display: flex; margin-left: auto; margin-right: 14px; background: var(--negro); box-shadow: 0 0 0 2px var(--crema); }
+.idiomas a { min-width: 50px; padding: 11px 10px; font-weight: 600; font-size: 17px; text-align: center; text-decoration: none; color: var(--crema); }
+.idiomas a + a { border-left: 1px solid #5A5F64; }
+.idiomas a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.idiomas [aria-current] { background: var(--amarillo); color: var(--negro); }
 .barra .boton { padding: 11px 18px; font-size: 17px; box-shadow: 0 0 0 2px var(--crema); }
 
 .boton { display: inline-block; font-weight: 600; text-decoration: none; padding: 16px 26px; background: var(--negro); color: var(--crema); transition: transform .25s cubic-bezier(.2,.8,.2,1); }
@@ -56,6 +61,7 @@ em { padding: 0 .14em; margin: 0 -.06em; white-space: nowrap; background: linear
 
 .video { display: block; width: min(100%, 470px); background: var(--negro); color: var(--crema); text-decoration: none; font-weight: 600; transition: box-shadow .3s; }
 .video span { display: block; padding: 13px 18px; }
+small { display: block; font-size: 16px; font-weight: 400; }
 .video:hover, .plato:hover, .ficha:hover { box-shadow: 0 0 0 6px var(--amarillo); }
 
 .balanza { color: var(--crema); height: 280vh; }
@@ -99,6 +105,10 @@ footer { position: absolute; left: var(--margen); right: var(--margen); bottom: 
 @media (max-width: 800px), (max-aspect-ratio: 1/1) {
   .barra { padding-top: 12px; padding-bottom: 12px; }
   .barra .logo img { width: 54px; height: 54px; }
+  .barra .largo { display: none; }
+  .barra .boton { padding: 11px 14px; font-size: 16px; }
+  .idiomas { margin-right: 10px; }
+  .idiomas a { min-width: 42px; padding: 11px 6px; font-size: 16px; }
   .fijo { justify-content: flex-end; padding-bottom: 34px; }
   .texto, .inicio .texto { width: 100%; }
   .texto p { margin: 14px 0 18px; }
@@ -108,7 +118,7 @@ footer { position: absolute; left: var(--margen); right: var(--margen); bottom: 
   .balanza .fijo { justify-content: center; gap: 48px; }
   .peso { --ancho: 92vw; --largo: 23.5vw; height: 84vw; }
   .plato { width: 43vw; margin-left: -21.5vw; }
-  .plato span { font-size: 17px; padding: 10px 12px; }
+  .plato span { font-size: 16px; padding: 10px 8px; }
   .ficha { grid-template-columns: 1fr; top: 90px; }
   .ficha + .ficha { top: 112px; }
   .ficha div { gap: 20px; }

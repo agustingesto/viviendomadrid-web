@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-densidad="personas por hectárea">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +12,14 @@
 <meta property="og:description" content="Cómo es de verdad vivir en Madrid: barrios, alquiler, coste de vida y mudanza.">
 <meta property="og:image" content="https://viviendomadrid.es/logo.png">
 <meta property="og:url" content="https://viviendomadrid.es/">
+<link rel="canonical" href="https://viviendomadrid.es/">
+<link rel="alternate" hreflang="es" href="https://viviendomadrid.es/">
+<link rel="alternate" hreflang="pt-BR" href="https://viviendomadrid.es/pt/">
+<link rel="alternate" hreflang="en" href="https://viviendomadrid.es/en/">
+<link rel="alternate" hreflang="x-default" href="https://viviendomadrid.es/">
 <link rel="icon" href="/logo.png">
 <link rel="preload" href="/Poppins-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/home.css?v=3">
+<link rel="stylesheet" href="/home.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -23,7 +28,12 @@
 
 <header class="barra">
   <a href="#inicio" class="logo"><img src="/img/logo.webp" alt="Viviendo Madrid, volver arriba" width="64" height="64"></a>
-  <a class="boton" href="https://www.youtube.com/@viviendomadrid">Canal de YouTube</a>
+  <nav class="idiomas" aria-label="Idioma">
+    <a href="/" hreflang="es" lang="es" title="Español" aria-label="Español" aria-current="page">ES</a>
+    <a href="/pt/" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português">PT</a>
+    <a href="/en/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  </nav>
+  <a class="boton" href="https://www.youtube.com/@viviendomadrid"><span class="largo">Canal de </span>YouTube</a>
 </header>
 
 <main>
@@ -128,6 +138,6 @@
   </section>
 </main>
 <script src="/earcut.min.js" defer></script>
-<script src="/home.js?v=3" defer></script>
+<script src="/home.js?v=4" defer></script>
 </body>
 </html>

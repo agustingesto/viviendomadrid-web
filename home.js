@@ -131,7 +131,7 @@
   const ETIQ = [['San Diego', 'altura', 1], ['Acacias', 'acacias'], ['Hispanoamérica', 'hispano'], ['Recoletos', 'salamanca'], ['Goya', 'salamanca'], ['Lista', 'salamanca'], ['Castellana', 'salamanca']].filter(e => !eraVertical || e[1] !== 'salamanca')
     .map(([n, e, tarde]) => {
       const el = document.createElement('span'), b = barrios.find(q => q.n === n);
-      el.textContent = e === 'salamanca' ? n : `${n}: ${b.d} personas por hectárea`;
+      el.textContent = e === 'salamanca' ? n : `${n}: ${b.d} ${raiz.dataset.densidad}`;
       document.getElementById('etiquetas').append(el);
       return { el, b, e, tarde };
     });
@@ -212,6 +212,10 @@
   }
 
   // ---------- bucle: solo dibuja si algo se mueve ----------
+  // al cambiar de idioma se sigue en el mismo punto de la página
+  const guardado = sessionStorage.getItem('punto');
+  if (guardado) { sessionStorage.removeItem('punto'); scrollTo(0, guardado * (raiz.scrollHeight - innerHeight)); }
+  document.querySelectorAll('.idiomas a').forEach(a => a.addEventListener('click', () => sessionStorage.setItem('punto', scrollY / (raiz.scrollHeight - innerHeight))));
   let y = scrollY, pedido = 0, antes = 0;
   function paso(ahora) {
     pedido = 0;
