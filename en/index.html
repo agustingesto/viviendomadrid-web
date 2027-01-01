@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-densidad="people per hectare">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<title>Viviendo Madrid: what it’s really like to live in Madrid</title>
+<meta name="description" content="What it’s like to live in Madrid: neighbourhoods, rent, cost of living and moving, with data and walks through its streets.">
+<meta name="theme-color" content="#FFC629">
+<meta property="og:title" content="Viviendo Madrid">
+<meta property="og:description" content="What it’s really like to live in Madrid: neighbourhoods, rent, cost of living and moving.">
+<meta property="og:image" content="https://viviendomadrid.es/logo.png">
+<meta property="og:url" content="https://viviendomadrid.es/en/">
+<link rel="canonical" href="https://viviendomadrid.es/en/">
+<link rel="alternate" hreflang="es" href="https://viviendomadrid.es/">
+<link rel="alternate" hreflang="pt-BR" href="https://viviendomadrid.es/pt/">
+<link rel="alternate" hreflang="en" href="https://viviendomadrid.es/en/">
+<link rel="alternate" hreflang="x-default" href="https://viviendomadrid.es/">
+<link rel="icon" href="/logo.png">
+<link rel="preload" href="/Poppins-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/home.css?v=4">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<canvas id="mapa" aria-hidden="true"></canvas>
+<div id="etiquetas" aria-hidden="true"></div>
+
+<header class="barra">
+  <a href="#inicio" class="logo"><img src="/img/logo.webp" alt="Viviendo Madrid, back to top" width="64" height="64"></a>
+  <nav class="idiomas" aria-label="Language">
+    <a href="/" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a>
+    <a href="/pt/" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português">PT</a>
+    <a href="/en/" aria-current="page" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  </nav>
+  <a class="boton" href="https://www.youtube.com/@viviendomadrid">YouTube<span class="largo"> channel</span></a>
+</header>
+
+<main>
+  <section id="inicio" class="escena inicio" data-escena="inicio">
+    <div class="fijo">
+      <div class="texto">
+        <h1>What is it <em>really</em> like to live in Madrid?</h1>
+        <p>Neighbourhoods, rent, cost of living and moving. We show it on video, with data and walks through its streets.</p>
+        <div class="botones">
+          <a class="boton" href="https://youtu.be/9BokOXyWzeA">Watch the latest video</a>
+          <span class="baja">Scroll to build the city</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena" data-escena="puzle">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Madrid is a <em>131-piece</em> puzzle</h2>
+        <p>Each piece is a neighbourhood, in its real shape.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena" data-escena="altura">
+    <div class="fijo">
+      <div class="texto">
+        <h2>And no two are <em>alike</em></h2>
+        <p>The taller the block, the more people live per hectare: 480 in San Diego and fewer than one in El Pardo.</p>
+        <p class="fuente">Madrid City Council, Panel de indicadores 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="acacias">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Acacias</h2>
+        <p>The residential neighbourhood just a step away from Sol.</p>
+        <a class="video" href="https://youtu.be/Fw7ZFChK6JY"><img src="/img/04.webp" alt="" width="1120" height="630" loading="lazy"><span>Watch the Acacias video <small>In Spanish</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="salamanca">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Barrio de Salamanca</h2>
+        <p>What nobody tells you about Madrid’s most expensive neighbourhood.</p>
+        <a class="video" href="https://youtu.be/d3zyBvNQhJI"><img src="/img/06.webp" alt="" width="1120" height="630" loading="lazy"><span>Watch the Salamanca video <small>In Spanish</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena barrio" data-escena="hispano">
+    <div class="fijo">
+      <div class="texto">
+        <h2>Hispano&shy;américa</h2>
+        <p>Living next to the Bernabéu: dream or nightmare?</p>
+        <a class="video" href="https://youtu.be/9BokOXyWzeA"><img src="/img/08.webp" alt="" width="1120" height="630" loading="lazy"><span>Watch the Hispanoamérica video <small>In Spanish, with English subtitles</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="escena balanza" data-escena="balanza">
+    <div class="fijo">
+      <h2>Worth the price? <em>We weigh it</em></h2>
+      <div class="peso">
+        <div class="brazo"></div>
+        <a class="plato izq" href="https://youtu.be/0IbNGNGgSqY"><i></i><img src="/img/05.webp" alt="" width="1120" height="630" loading="lazy"><span>The 10 most undervalued neighbourhoods <small>In Spanish</small></span></a>
+        <a class="plato der" href="https://youtu.be/8nE6Kb74tGM"><i></i><img src="/img/07.webp" alt="" width="1120" height="630" loading="lazy"><span>The 10 most overvalued neighbourhoods <small>In Spanish</small></span></a>
+        <div class="pie"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="maleta" data-escena="maleta">
+    <h2>Before you <em>pack</em></h2>
+    <a class="ficha" href="https://youtu.be/rxGFmM7S00Q">
+      <img src="/img/01.webp" alt="" width="1120" height="630" loading="lazy">
+      <div><h3>What nobody tells you before moving to Madrid</h3><span>Watch the video (in Spanish)</span></div>
+    </a>
+    <a class="ficha oscura" href="https://youtu.be/D2fkzixlylk">
+      <img src="/img/02.webp" alt="" width="1120" height="630" loading="lazy">
+      <div><h3>The housing crisis: what you need to know before you move</h3><span>Watch the video (in Spanish)</span></div>
+    </a>
+  </section>
+
+  <section class="escena final" data-escena="final">
+    <div class="fijo">
+      <div class="texto">
+        <h2>So where do <em>you</em> fit in?</h2>
+        <p>We explore Madrid one neighbourhood at a time, so you can find out before you move.</p>
+        <div class="botones">
+          <a class="boton" href="https://www.youtube.com/@viviendomadrid?sub_confirmation=1">Subscribe on YouTube</a>
+          <a class="boton claro" href="https://www.instagram.com/viviendomadrid.es/">Follow us on Instagram</a>
+        </div>
+      </div>
+      <footer>Viviendo Madrid · <a href="/privacidad/">Privacy policy (in Spanish)</a> · Neighbourhood boundaries: Madrid City Council Geoportal</footer>
+    </div>
+  </section>
+</main>
+<script src="/earcut.min.js" defer></script>
+<script src="/home.js?v=4" defer></script>
+</body>
+</html>
