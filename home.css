@@ -3,7 +3,7 @@
 @font-face { font-family: Poppins; font-weight: 800; src: url(/Poppins-ExtraBold.ttf); font-display: swap; }
 @font-face { font-family: Poppins; font-weight: 800; font-style: italic; src: url(/Poppins-ExtraBoldItalic.ttf); font-display: swap; }
 
-:root { --crema: #F6F1E9; --negro: #1E1E1E; --amarillo: #FFC629; --margen: clamp(20px, 6vw, 110px); }
+:root { color-scheme: only light; --crema: #F6F1E9; --negro: #1E1E1E; --amarillo: #FFC629; --margen: clamp(20px, 6vw, 110px); }
 * { box-sizing: border-box; margin: 0; }
 html { background: var(--crema); }
 body { color: var(--negro); font: 400 clamp(18px, 1.35vw, 23px)/1.5 Poppins, system-ui, sans-serif; overflow-x: clip; }
@@ -26,6 +26,9 @@ img { display: block; width: 100%; height: auto; }
 .boton:active { transform: none; }
 .boton.claro { background: var(--crema); color: var(--negro); }
 .botones { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* la web es siempre clara: declarar el modo oscuro con los mismos colores evita que el navegador los invierta */
+@media (prefers-color-scheme: dark) { html, body { background-color: #F6F1E9; color: #1E1E1E; } }
 
 main { position: relative; }
 .escena { height: 230vh; }

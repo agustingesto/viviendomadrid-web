@@ -3,9 +3,12 @@
 @font-face { font-family: Poppins; font-weight: 800; src: url(/Poppins-ExtraBold.ttf); font-display: swap; }
 @font-face { font-family: Poppins; font-weight: 800; font-style: italic; src: url(/Poppins-ExtraBoldItalic.ttf); font-display: swap; }
 
-:root { --crema: #F6F1E9; --negro: #1E1E1E; --amarillo: #FFC629; --gris: #5A5F64; --linea: #CFC6B8; }
+:root { color-scheme: only light; --crema: #F6F1E9; --negro: #1E1E1E; --amarillo: #FFC629; --gris: #5A5F64; --linea: #CFC6B8; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--crema); color: var(--negro); font: 400 18px/1.6 Poppins, system-ui, sans-serif; }
+/* la web es siempre clara: declarar el modo oscuro con los mismos colores evita que el navegador los invierta */
+@media (prefers-color-scheme: dark) { html, body { background-color: #F6F1E9; color: #1E1E1E; } }
+
 .caja { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
 a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 2px; text-decoration-color: var(--amarillo); }
 a:focus-visible { outline: 3px solid var(--negro); outline-offset: 3px; }

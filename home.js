@@ -88,8 +88,8 @@
     lado = mix(lado, uSuelta*.74, pieza*uG.w);
     vCol = mix(lado*(.72+.5*luz), tapa*(.72+.37*luz), smoothstep(.35,.75,abs(n.z)*step(aN.x*aN.x+aN.y*aN.y,.5)+.0));
   }`;
-  const FS = `precision highp float; varying vec3 vCol; uniform float uSombra, uOp, uVelo; uniform vec3 uRes;
-  void main(){ float s = uRes.z>.5 ? smoothstep(.53,.68,gl_FragCoord.y/uRes.y) : smoothstep(.3,.52,gl_FragCoord.x/uRes.x); float o = uOp*mix(1.,s,uVelo); gl_FragColor = uSombra>.5 ? vec4(0.,0.,0.,.15*o) : vec4(vCol*o, o); }`;
+  const FS = `precision highp float; varying vec3 vCol; uniform float uSombra, uOp, uVelo; uniform vec3 uRes, uFondo;
+  void main(){ float s = uRes.z>.5 ? smoothstep(.53,.68,gl_FragCoord.y/uRes.y) : smoothstep(.3,.52,gl_FragCoord.x/uRes.x); float o = uOp*mix(1.,s,uVelo); gl_FragColor = uSombra>.5 ? vec4(uFondo*(1.-.15*o), 1.) : vec4(mix(uFondo, vCol, o), 1.); }`;
   const prog = gl.createProgram();
   for (const [t, s] of [[gl.VERTEX_SHADER, VS], [gl.FRAGMENT_SHADER, FS]]) {
     const h = gl.createShader(t); gl.shaderSource(h, s); gl.compileShader(h);
@@ -104,7 +104,7 @@
   [['aP', 3, 0], ['aN', 2, 3], ['aC', 4, 5], ['aR', 4, 9]].forEach(([n, t, d]) => {
     const l = gl.getAttribLocation(prog, n); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, t, gl.FLOAT, false, PASO * 4, d * 4);
   });
-  const U = {}; 'uVP uDes uAmp uCam uEx uSube uT uSombra uCae uG uTapa uLado uMarca uSuelta uOp uVelo uRes'.split(' ').forEach(n => U[n] = gl.getUniformLocation(prog, n));
+  const U = {}; 'uVP uDes uAmp uCam uEx uSube uT uSombra uCae uG uTapa uLado uMarca uSuelta uOp uVelo uRes uFondo'.split(' ').forEach(n => U[n] = gl.getUniformLocation(prog, n));
 
   // ---------- escenas ----------
   const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
@@ -188,12 +188,12 @@
     const v = camara(c), alto = vertical();
     const des = alto ? [0, c.sx ? .42 : 0] : [c.sx, 0];
     document.body.style.backgroundColor = `rgb(${c.fondo.map(q => Math.round(q * 255))})`;
-    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.clearColor(...c.fondo, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     if (c.op > .004) {
       const mh = v.d * Math.tan(15 * rad);
       gl.uniformMatrix4fv(U.uVP, false, v.m); gl.uniform2fv(U.uDes, des);
       gl.uniform2f(U.uAmp, mh * v.asp * 1.02, mh * 1.05); gl.uniform3f(U.uCam, c.x - des[0] * mh * v.asp * c.ex, c.y - des[1] * mh * c.ex, 0);
-      gl.uniform1f(U.uEx, c.ex); gl.uniform1f(U.uSube, c.sube); gl.uniform1f(U.uT, t); gl.uniform1f(U.uCae, c.cae); gl.uniform1f(U.uOp, c.op); gl.uniform1f(U.uVelo, c.velo); gl.uniform3f(U.uRes, lienzo.width, lienzo.height, alto ? 1 : 0);
+      gl.uniform1f(U.uEx, c.ex); gl.uniform1f(U.uSube, c.sube); gl.uniform1f(U.uT, t); gl.uniform1f(U.uCae, c.cae); gl.uniform1f(U.uOp, c.op); gl.uniform1f(U.uVelo, c.velo); gl.uniform3fv(U.uFondo, c.fondo); gl.uniform3f(U.uRes, lienzo.width, lienzo.height, alto ? 1 : 0);
       gl.uniform4f(U.uG, c.g1, c.g2, c.g3, c.g4);
       gl.uniform3fv(U.uTapa, c.tapa); gl.uniform3fv(U.uLado, c.lado); gl.uniform3fv(U.uMarca, AM); gl.uniform3fv(U.uSuelta, c.suelta);
       gl.disable(gl.DEPTH_TEST); gl.uniform1f(U.uSombra, 1); gl.drawArrays(gl.TRIANGLES, 0, total);
